@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ShopEase</title>
+<style>
+body{margin:0;font-family:Arial}
+nav{background:#222;color:white;padding:15px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:22px;font-weight:bold}
+ul{display:flex;gap:20px;list-style:none}
+a{color:white;text-decoration:none}
+.right{display:flex;gap:20px}
+.menu{display:none;font-size:25px}
+.container{border:1px solid black;margin:0 30px;height:310px}
+@media(max-width:768px){
+ul{display:none;flex-direction:column;width:100%;text-align:center}
+ul.active{display:flex}
+.menu{display:block}
+nav{flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">ShopEase</div>
+<ul id="links">
+<li><a href="#">Home</a></li>
+<li><a href="#">Products</a></li>
+<li><a href="#">Categories</a></li>
+<li><a href="#">Deals</a></li>
+<li><a href="#">Contact</a></li></ul>
+<div class="menu" onclick="document.getElementById('links').classList.toggle('active')">☰</div>
+<div class="right"><a href="#">Cart 🛒</a><a href="#">Login</a></div></nav>
+<div class="container">
+<b>Welcome to ShopEase!</b>
+<p>Your one-stop destination for all shopping needs.</p>
+</div>
+</body>
+</html>
